@@ -1,4 +1,4 @@
-⚖️ Lawlifu AI: Agentic RAG for East African Jurisprudence
+⚖️ Lawlify AI: Agentic RAG for East African Jurisprudence
 
 Lawlifu AI is a specialized, production-grade Retrieval-Augmented Generation (RAG) engine designed for the legal complexities of Kenya and the East African Community (EAC).
 Unlike generic AI, Lawlifu uses Agentic workflows to navigate authoritative statutes, gazettes, and case law with zero hallucinations and mandatory citations.
